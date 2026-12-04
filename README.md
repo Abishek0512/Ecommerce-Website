@@ -49,30 +49,8 @@ cd ../admin
 npm install
 ```
 
-### 3. Configure Environment Variables
 
-Create a `.env` file in `backend/` with your configuration:
-
-```env
-MONGODB_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-ADMIN_EMAIL=your_admin_email
-ADMIN_PASSWORD=your_admin_password
-CLOUDINARY_NAME=your_cloudinary_name
-CLOUDINARY_API_KEY=your_cloudinary_api_key
-CLOUDINARY_SECRET_KEY=your_cloudinary_secret_key
-STRIPE_SECRET_KEY=your_stripe_secret_key
-RAZORPAY_KEY_ID=your_razorpay_key_id
-RAZORPAY_KEY_SECRET=your_razorpay_key_secret
-```
-
-Create `.env` files in `frontend/` and `admin/` pointing to your backend URL:
-
-```env
-VITE_BACKEND_URL=http://localhost:4000
-```
-
-### 4. Run the Application
+### 3. Run the Application
 
 Open three separate terminals to run each service:
 
@@ -93,9 +71,3 @@ npm run dev
 cd admin
 npm run dev
 ```
-
-## Available Scripts
-
-- **Backend (`backend/`)**: `npm start` (production), `npm run server` / `npm run dev` (development with nodemon)
-- **Frontend (`frontend/`)**: `npm run dev`, `npm run build`, `npm run preview`, `npm run lint`
-- **Admin (`admin/`)**: `npm run dev`, `npm run build`, `npm run preview`, `npm run lint`
